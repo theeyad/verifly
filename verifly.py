@@ -431,7 +431,7 @@ def verify_user(
             cv2.imshow(window_name, preview)
 
             if streak >= STABLE_FRAMES:
-                result = "matched" if verdict else "unmatched"
+                result = "authenticated" if verdict else "unauthenticated"
                 open_page(DASHBOARD_URL if verdict else HOME_URL)
                 return result
 
