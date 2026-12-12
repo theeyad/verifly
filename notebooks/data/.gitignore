@@ -1,0 +1,5 @@
+/source/admin/**
+!/source/admin/README.md
+/source/impostor/**
+!/source/impostor/README.md
+/evaluation_run_*/
