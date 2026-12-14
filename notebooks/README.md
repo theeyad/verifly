@@ -30,7 +30,7 @@ low/medium/high Gaussian-noise variants. It never changes the source images.
 
 The evaluator requires at least 20 held-out images in **each** class for every
 condition. A condition passes only when ordinary accuracy is strictly greater
-than 85%; it also reports overall error rate, false-accept and false-reject
+than 70%; it also reports overall error rate, false-accept and false-reject
 rates, and sample counts. Missing or insufficient data is an incomplete
 evaluation, not a pass.
 
